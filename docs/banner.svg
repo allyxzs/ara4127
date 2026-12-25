@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#be185d"/><stop offset="1" stop-color="#fb7185"/></linearGradient></defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <g fill="#ffffff" opacity="0.28"><ellipse cx="1030" cy="185" rx="62" ry="48"/><circle cx="962" cy="128" r="24"/><circle cx="1012" cy="104" r="27"/><circle cx="1064" cy="108" r="25"/><circle cx="1102" cy="140" r="21"/></g>
+  <text x="70" y="138" font-family="Arial, sans-serif" font-size="58" font-weight="bold" fill="#ffffff">ARA 4127 · Caregiver · Pet Rabbits</text>
+  <text x="72" y="198" font-family="Arial, sans-serif" font-size="30" fill="#ffe4e6">Crystal core · local-first · EN/PT/ES</text>
+</svg>
